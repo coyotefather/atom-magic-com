@@ -56,7 +56,6 @@ export function Search() {
 	return (
 		<InstantSearchNext
 			indexName="entries"
-			future={{ preserveSharedStateOnUnmount: false }}
 			searchClient={searchClient}
 			routing={{
 				router: {
